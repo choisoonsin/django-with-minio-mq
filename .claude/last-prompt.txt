@@ -1,1 +1,1 @@
-@apps\api\todo\models.py 이 모델 컨벤션에 맞게 고쳐줘
+너가 직접 git을 핸들링 해봐

@@ -2,3 +2,6 @@ find D:/django_with_minio_mq -name "*.py" -not -path "*/venv/*" | wc -l
 find D:/django_with_minio_mq -name "*.py" -not -path "*/venv/*" | sort
 ls D:/django_with_minio_mq/
 mkdir -p "D:/django_with_minio_mq/tools/api_tester_mcp"
+git -C "D:/django_with_minio_mq" status
+git -C "D:/django_with_minio_mq" rm -r --cached "apps/api/todo/__pycache__" db.sqlite3
+git -C "D:/django_with_minio_mq" status
