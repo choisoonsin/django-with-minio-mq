@@ -1,0 +1,4 @@
+find D:/django_with_minio_mq -name "*.py" -not -path "*/venv/*" | wc -l
+find D:/django_with_minio_mq -name "*.py" -not -path "*/venv/*" | sort
+ls D:/django_with_minio_mq/
+mkdir -p "D:/django_with_minio_mq/tools/api_tester_mcp"

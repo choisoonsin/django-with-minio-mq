@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "django-api-tester": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "./tools/api_tester_mcp/server.py"
+      ],
+      "env": {}
+    }
+  }
+}
